@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "active": [],
+  "queue": [],
+  "history": [
+    {
+      "type": "MASUK",
+      "plate": "B1234",
+      "category": "motor",
+      "slot": "B01",
+      "time": "2026-12-18T21:38:11"
+    },
+    {
+      "type": "KELUAR",
+      "plate": "B1234",
+      "category": "motor",
+      "slot": "B01",
+      "time": "2026-12-18T21:38:30",
+      "hours": 1,
+      "fee": 2000
+    }
+  ]
+}
