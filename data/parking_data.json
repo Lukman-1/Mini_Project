@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "active": [
+    {
+      "plate": "F1234",
+      "category": "motor",
+      "slot": "B01",
+      "entry_time": "2026-12-19T20:55:02"
+    },
+    {
+      "plate": "F2345",
+      "category": "motor",
+      "slot": "B02",
+      "entry_time": "2026-12-19T20:55:16"
+    },
+    {
+      "plate": "B1111",
+      "category": "mobil",
+      "slot": "A02",
+      "entry_time": "2026-12-19T20:55:34"
+    },
+    {
+      "plate": "B2222",
+      "category": "mobil",
+      "slot": "A03",
+      "entry_time": "2026-12-19T20:55:41"
+    },
+    {
+      "plate": "C3333",
+      "category": "mobil",
+      "slot": "A04",
+      "entry_time": "2026-12-19T20:55:45"
+    },
+    {
+      "plate": "V3333",
+      "category": "mobil",
+      "slot": "A05",
+      "entry_time": "2026-12-19T20:55:49"
+    },
+    {
+      "plate": "M1234",
+      "category": "mobil",
+      "slot": "C01",
+      "entry_time": "2026-12-19T20:56:04"
+    }
+  ],
+  "queue": [],
+  "history": [
+    {
+      "type": "MASUK",
+      "plate": "B1234",
+      "category": "motor",
+      "slot": "B01",
+      "time": "2026-12-18T21:38:11"
+    },
+    {
+      "type": "KELUAR",
+      "plate": "B1234",
+      "category": "motor",
+      "slot": "B01",
+      "time": "2026-12-18T21:38:30",
+      "hours": 1,
+      "fee": 2000
+    },
+    {
+      "type": "MASUK",
+      "plate": "B1235",
+      "category": "mobil",
+      "slot": "A01",
+      "time": "2026-12-19T20:54:39"
+    },
+    {
+      "type": "MASUK",
+      "plate": "F1234",
+      "category": "motor",
+      "slot": "B01",
+      "time": "2026-12-19T20:55:02"
+    },
+    {
+      "type": "MASUK",
+      "plate": "F2345",
+      "category": "motor",
+      "slot": "B02",
+      "time": "2026-12-19T20:55:16"
+    },
+    {
+      "type": "MASUK",
+      "plate": "B1111",
+      "category": "mobil",
+      "slot": "A02",
+      "time": "2026-12-19T20:55:34"
+    },
+    {
+      "type": "MASUK",
+      "plate": "B2222",
+      "category": "mobil",
+      "slot": "A03",
+      "time": "2026-12-19T20:55:41"
+    },
+    {
+      "type": "MASUK",
+      "plate": "C3333",
+      "category": "mobil",
+      "slot": "A04",
+      "time": "2026-12-19T20:55:45"
+    },
+    {
+      "type": "MASUK",
+      "plate": "V3333",
+      "category": "mobil",
+      "slot": "A05",
+      "time": "2026-12-19T20:55:49"
+    },
+    {
+      "type": "MASUK",
+      "plate": "M1234",
+      "category": "mobil",
+      "slot": "C01",
+      "time": "2026-12-19T20:56:04"
+    },
+    {
+      "type": "KELUAR",
+      "plate": "B1235",
+      "category": "mobil",
+      "slot": "A01",
+      "time": "2026-12-20T11:58:47",
+      "hours": 16,
+      "fee": 80000
+    }
+  ]
+}
